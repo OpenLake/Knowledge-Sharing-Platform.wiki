@@ -1,0 +1,10 @@
+- Home Page
+- Review
+  - Courses Page
+  - Professors
+- Notes
+- Question Papers
+- Auth
+  - Sign In
+  - Sign Up
+- User Profile Page
